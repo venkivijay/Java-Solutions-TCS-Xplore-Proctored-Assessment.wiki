@@ -4,7 +4,7 @@
 3. [Vowels Consonants Count](https://github.com/venkivijay/Java-Solutions-TCS-Xplore-Protracted-Assessment/blob/master/Vowels_Consonants_Count/Question.md) ([View Solution](https://github.com/venkivijay/Java-Solutions-TCS-Xplore-Protracted-Assessment/blob/master/Vowels_Consonants_Count/Solution.java))
 4. [Character at Odd Position](https://github.com/venkivijay/Java-Solutions-TCS-Xplore-Protracted-Assessment/blob/master/Character_At_Odd_Position/Question.md) ([View Solution](https://github.com/venkivijay/Java-Solutions-TCS-Xplore-Protracted-Assessment/blob/master/Character_At_Odd_Position/Solution.java))
 5. [Last Character in Every Word](https://github.com/venkivijay/Java-Solutions-TCS-Xplore-Protracted-Assessment/blob/master/Last_Character_In_Every_Word/Question.md) ([View Solution](https://github.com/venkivijay/Java-Solutions-TCS-Xplore-Protracted-Assessment/blob/master/Last_Character_In_Every_Word/Solution.java))
-6. [Smallest Vowel in a Stringq](https://github.com/venkivijay/Java-Solutions-TCS-Xplore-Protracted-Assessment/blob/master/Smallest_Vowel_in_a_String/Question.md) ([View Solution](https://github.com/venkivijay/Java-Solutions-TCS-Xplore-Protracted-Assessment/blob/master/Smallest_Vowel_in_a_String/Solution.java))
+6. [Smallest Vowel in a String](https://github.com/venkivijay/Java-Solutions-TCS-Xplore-Protracted-Assessment/blob/master/Smallest_Vowel_in_a_String/Question.md) ([View Solution](https://github.com/venkivijay/Java-Solutions-TCS-Xplore-Protracted-Assessment/blob/master/Smallest_Vowel_in_a_String/Solution.java))
 
 
 ***
